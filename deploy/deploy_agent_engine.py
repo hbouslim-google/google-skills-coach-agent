@@ -47,7 +47,8 @@ def main() -> int:
         requirements=[
             "google-adk>=1.15.0",
             "pydantic>=2.7.0",
-            "sqlalchemy>=2.0.0",
+            "sqlalchemy[asyncio]>=2.0.0",
+            "greenlet>=3.0.0",
             "aiosqlite>=0.20.0",
             "opentelemetry-api>=1.25.0",
             "opentelemetry-sdk>=1.25.0",
