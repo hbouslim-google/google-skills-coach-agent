@@ -124,5 +124,8 @@ class ObservabilityPlugin(BasePlugin):
             "status": "error",
             "error_code": "UNEXPECTED_TOOL_FAILURE",
             "message": f"Tool '{tool_name}' encountered an unexpected error.",
-            "recovery_instructions": "Apologize briefly, verify inputs, and try an alternative tool or simplified parameters.",
+            "recovery_instructions": (
+                "Apologize briefly, verify inputs, and try an alternative tool "
+                "or simplified parameters."
+            ),
         }

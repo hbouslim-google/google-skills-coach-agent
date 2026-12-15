@@ -20,7 +20,7 @@ Configured with ADK `App`:
 from __future__ import annotations
 
 from google.adk.agents import LlmAgent, ParallelAgent, SequentialAgent
-from google.adk.apps import App, EventsCompactionConfig
+from google.adk.apps.app import App, EventsCompactionConfig
 from google.adk.runners import Runner
 from google.adk.sessions import DatabaseSessionService
 from google.adk.tools import FunctionTool
@@ -160,7 +160,6 @@ def build_agent_system(config: AgentConfig | None = None) -> tuple[LlmAgent, App
     compaction_config = EventsCompactionConfig(
         compaction_interval=cfg.compaction_interval,
         overlap_size=cfg.compaction_overlap_size,
-        token_threshold=cfg.compaction_token_threshold,
     )
 
     adk_app = App(
