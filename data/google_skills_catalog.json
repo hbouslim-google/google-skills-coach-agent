@@ -1,0 +1,334 @@
+{
+  "catalog_version": "2026.1",
+  "platform": "Google Skills (https://www.skills.google)",
+  "topics": [
+    {
+      "id": "cloud_foundations",
+      "name": "Cloud Foundations",
+      "description": "Core Google Cloud concepts, resource hierarchy, billing, and digital transformation."
+    },
+    {
+      "id": "ai_and_ml",
+      "name": "AI & Machine Learning",
+      "description": "Generative AI, Gemini, Vertex AI, Agent Development Kit (ADK), MLOps, and Responsible AI."
+    },
+    {
+      "id": "security",
+      "name": "Cloud Security",
+      "description": "IAM, VPC Service Controls, Cloud KMS, Security Command Center, Zero Trust, and SecOps."
+    },
+    {
+      "id": "infrastructure",
+      "name": "Cloud Infrastructure",
+      "description": "Compute Engine, GKE, Cloud Run, load balancing, storage, and high-availability architecture."
+    },
+    {
+      "id": "data_engineering",
+      "name": "Data Engineering & Analytics",
+      "description": "BigQuery, Dataflow, Pub/Sub, Dataproc, Looker, and streaming/batch analytics pipelines."
+    },
+    {
+      "id": "networking",
+      "name": "Cloud Networking",
+      "description": "VPC design, hybrid connectivity, Cloud Interconnect, Cloud Armor, DNS, and network security."
+    },
+    {
+      "id": "devops_and_sre",
+      "name": "DevOps & SRE",
+      "description": "CI/CD with Cloud Build, Cloud Deploy, Terraform IaC, Cloud Monitoring, and SRE SLOs."
+    },
+    {
+      "id": "application_development",
+      "name": "Application Development",
+      "description": "Cloud-native APIs, Cloud Run, Eventarc, Apigee, microservices, and serverless apps."
+    },
+    {
+      "id": "databases",
+      "name": "Cloud Databases",
+      "description": "Cloud SQL, AlloyDB, Cloud Spanner, Bigtable, Firestore, and database migrations."
+    },
+    {
+      "id": "workspace_and_productivity",
+      "name": "Google Workspace & Productivity",
+      "description": "Gemini for Google Workspace, administration, collaboration workflows, and AppSheet."
+    }
+  ],
+  "items": [
+    {
+      "id": "gs-found-001",
+      "title": "Google Cloud Fundamentals: Core Infrastructure",
+      "topics": ["cloud_foundations", "infrastructure"],
+      "content_type": "course",
+      "level": "beginner",
+      "estimated_hours": 6.0,
+      "prerequisites": [],
+      "skills": ["IAM", "Compute Engine", "Cloud Storage", "VPC", "GKE"],
+      "url": "https://www.skills.google/course_templates/60",
+      "summary": "Introduces core Google Cloud compute, storage, networking, and IAM building blocks."
+    },
+    {
+      "id": "gs-found-002",
+      "title": "Digital Transformation with Google Cloud",
+      "topics": ["cloud_foundations"],
+      "content_type": "course",
+      "level": "beginner",
+      "estimated_hours": 3.0,
+      "prerequisites": [],
+      "skills": ["Cloud Strategy", "TCO", "Modernization"],
+      "url": "https://www.skills.google/paths/9",
+      "summary": "Covers cloud adoption fundamentals, business value, and modernization patterns."
+    },
+    {
+      "id": "gs-ai-001",
+      "title": "Introduction to Generative AI Learning Path",
+      "topics": ["ai_and_ml", "cloud_foundations"],
+      "content_type": "course",
+      "level": "beginner",
+      "estimated_hours": 5.0,
+      "prerequisites": [],
+      "skills": ["Generative AI", "LLMs", "Responsible AI", "Prompt Design"],
+      "url": "https://www.skills.google/paths/118",
+      "summary": "Foundational overview of Generative AI, LLMs, attention mechanisms, and Responsible AI."
+    },
+    {
+      "id": "gs-ai-002",
+      "title": "Prompt Design in Vertex AI",
+      "topics": ["ai_and_ml"],
+      "content_type": "skill_badge",
+      "level": "beginner",
+      "estimated_hours": 4.0,
+      "prerequisites": ["gs-ai-001"],
+      "skills": ["Vertex AI", "Gemini", "Prompt Engineering", "Multimodal AI"],
+      "url": "https://www.skills.google/course_templates/976",
+      "summary": "Hands-on skill badge covering prompt engineering, multimodal analysis, and Gemini in Vertex AI."
+    },
+    {
+      "id": "gs-ai-003",
+      "title": "Develop GenAI Apps with Gemini and Streamlit",
+      "topics": ["ai_and_ml", "application_development"],
+      "content_type": "skill_badge",
+      "level": "intermediate",
+      "estimated_hours": 5.5,
+      "prerequisites": ["gs-ai-002"],
+      "skills": ["Gemini API", "Function Calling", "Cloud Run", "Python"],
+      "url": "https://www.skills.google/course_templates/978",
+      "summary": "Build and deploy generative AI applications with Gemini function calling and Cloud Run."
+    },
+    {
+      "id": "gs-ai-004",
+      "title": "Building Multi-Agent Systems with ADK & Vertex AI Agent Engine",
+      "topics": ["ai_and_ml", "application_development"],
+      "content_type": "lab",
+      "level": "advanced",
+      "estimated_hours": 6.0,
+      "prerequisites": ["gs-ai-003"],
+      "skills": ["ADK", "Multi-Agent Orchestration", "Tool Calling", "Agent Engine", "Observability"],
+      "url": "https://www.skills.google/paths/17",
+      "summary": "Hands-on lab series building stateful multi-agent systems with tools, memory, and tracing."
+    },
+    {
+      "id": "gs-ai-005",
+      "title": "Production Machine Learning Systems & MLOps on Vertex AI",
+      "topics": ["ai_and_ml", "data_engineering", "devops_and_sre"],
+      "content_type": "course",
+      "level": "advanced",
+      "estimated_hours": 10.0,
+      "prerequisites": ["gs-ai-002"],
+      "skills": ["Vertex AI Pipelines", "Feature Store", "Model Monitoring", "MLOps"],
+      "url": "https://www.skills.google/paths/17",
+      "summary": "End-to-end ML system design, feature engineering, distributed training, and CI/CD for ML."
+    },
+    {
+      "id": "gs-sec-001",
+      "title": "Managing Security in Google Cloud",
+      "topics": ["security", "cloud_foundations"],
+      "content_type": "course",
+      "level": "beginner",
+      "estimated_hours": 6.0,
+      "prerequisites": ["gs-found-001"],
+      "skills": ["IAM", "Organization Policies", "Cloud KMS", "Audit Logs"],
+      "url": "https://www.skills.google/paths/15",
+      "summary": "Core security controls including IAM least privilege, encryption, and organization policies."
+    },
+    {
+      "id": "gs-sec-002",
+      "title": "Implement Cloud Security Fundamentals on Google Cloud",
+      "topics": ["security", "networking"],
+      "content_type": "skill_badge",
+      "level": "intermediate",
+      "estimated_hours": 5.0,
+      "prerequisites": ["gs-sec-001"],
+      "skills": ["VPC Service Controls", "Service Accounts", "Private Google Access", "KMS"],
+      "url": "https://www.skills.google/course_templates/645",
+      "summary": "Hands-on skill badge configuring IAM custom roles, VPC Service Controls, and Private Access."
+    },
+    {
+      "id": "gs-sec-003",
+      "title": "Securing Generative AI & Cloud Workloads with Security Command Center",
+      "topics": ["security", "ai_and_ml"],
+      "content_type": "lab",
+      "level": "advanced",
+      "estimated_hours": 5.0,
+      "prerequisites": ["gs-sec-002"],
+      "skills": ["Security Command Center", "Sensitive Data Protection", "Model Armor", "Threat Detection"],
+      "url": "https://www.skills.google/paths/15",
+      "summary": "Detect threats, redact PII with Sensitive Data Protection (DLP), and harden AI endpoints."
+    },
+    {
+      "id": "gs-inf-001",
+      "title": "Architecting with Google Compute Engine",
+      "topics": ["infrastructure", "networking"],
+      "content_type": "course",
+      "level": "intermediate",
+      "estimated_hours": 10.0,
+      "prerequisites": ["gs-found-001"],
+      "skills": ["Compute Engine", "MIGs", "Load Balancing", "Autoscaling", "Cloud Storage"],
+      "url": "https://www.skills.google/paths/12",
+      "summary": "Comprehensive course on resilient compute, managed instance groups, load balancing, and storage."
+    },
+    {
+      "id": "gs-inf-002",
+      "title": "Architecting with Google Kubernetes Engine (GKE)",
+      "topics": ["infrastructure", "devops_and_sre"],
+      "content_type": "course",
+      "level": "intermediate",
+      "estimated_hours": 9.0,
+      "prerequisites": ["gs-inf-001"],
+      "skills": ["GKE", "Kubernetes", "Autopilot", "Workload Identity", "Ingress"],
+      "url": "https://www.skills.google/paths/12",
+      "summary": "Deploy, scale, and secure containerized workloads on GKE Standard and Autopilot."
+    },
+    {
+      "id": "gs-inf-003",
+      "title": "Set Up an App Dev Environment on Google Cloud",
+      "topics": ["infrastructure", "application_development"],
+      "content_type": "skill_badge",
+      "level": "beginner",
+      "estimated_hours": 4.0,
+      "prerequisites": ["gs-found-001"],
+      "skills": ["Cloud Storage", "Pub/Sub", "Cloud Run", "IAM"],
+      "url": "https://www.skills.google/course_templates/637",
+      "summary": "Practical skill badge building event-driven apps with Cloud Storage, Pub/Sub, and Cloud Run."
+    },
+    {
+      "id": "gs-inf-004",
+      "title": "Reliable Google Cloud Infrastructure: Design and Process",
+      "topics": ["infrastructure", "devops_and_sre"],
+      "content_type": "course",
+      "level": "advanced",
+      "estimated_hours": 8.0,
+      "prerequisites": ["gs-inf-001", "gs-inf-002"],
+      "skills": ["HA/DR", "Microservices", "Capacity Planning", "Security Architecture", "Cost Optimization"],
+      "url": "https://www.skills.google/paths/12",
+      "summary": "Case-study driven architecture design covering high availability, DR, and reliability patterns."
+    },
+    {
+      "id": "gs-data-001",
+      "title": "Serverless Data Processing with Dataflow & Pub/Sub",
+      "topics": ["data_engineering"],
+      "content_type": "course",
+      "level": "intermediate",
+      "estimated_hours": 8.0,
+      "prerequisites": ["gs-found-001"],
+      "skills": ["Dataflow", "Apache Beam", "Pub/Sub", "Streaming Pipelines"],
+      "url": "https://www.skills.google/paths/16",
+      "summary": "Design batch and streaming ETL pipelines using Apache Beam on Cloud Dataflow and Pub/Sub."
+    },
+    {
+      "id": "gs-data-002",
+      "title": "Build a Data Warehouse with BigQuery",
+      "topics": ["data_engineering", "databases"],
+      "content_type": "skill_badge",
+      "level": "intermediate",
+      "estimated_hours": 5.0,
+      "prerequisites": ["gs-found-001"],
+      "skills": ["BigQuery", "Partitioning", "Clustering", "BigQuery ML"],
+      "url": "https://www.skills.google/course_templates/624",
+      "summary": "Optimize BigQuery schemas, partitioning, clustering, and SQL analytics at petabyte scale."
+    },
+    {
+      "id": "gs-net-001",
+      "title": "Networking in Google Cloud: Defining and Implementing Networks",
+      "topics": ["networking", "infrastructure"],
+      "content_type": "course",
+      "level": "intermediate",
+      "estimated_hours": 7.0,
+      "prerequisites": ["gs-found-001"],
+      "skills": ["Shared VPC", "VPC Peering", "Cloud Router", "Cloud NAT", "Firewall Policies"],
+      "url": "https://www.skills.google/paths/14",
+      "summary": "Enterprise VPC topologies, Shared VPC, peering, routing, and network firewall policies."
+    },
+    {
+      "id": "gs-net-002",
+      "title": "Hybrid Connectivity & Cloud Armor Lab Series",
+      "topics": ["networking", "security"],
+      "content_type": "lab",
+      "level": "advanced",
+      "estimated_hours": 5.0,
+      "prerequisites": ["gs-net-001"],
+      "skills": ["HA VPN", "Cloud Interconnect", "Cloud Armor", "Global Load Balancing"],
+      "url": "https://www.skills.google/paths/14",
+      "summary": "Configure HA VPN, BGP routing, and Cloud Armor WAF policies for production workloads."
+    },
+    {
+      "id": "gs-devops-001",
+      "title": "Implement DevOps Workflows in Google Cloud",
+      "topics": ["devops_and_sre", "application_development"],
+      "content_type": "skill_badge",
+      "level": "intermediate",
+      "estimated_hours": 5.0,
+      "prerequisites": ["gs-inf-002"],
+      "skills": ["Cloud Build", "Artifact Registry", "Cloud Deploy", "Canary Releases"],
+      "url": "https://www.skills.google/course_templates/716",
+      "summary": "Hands-on CI/CD skill badge using Cloud Build, Artifact Registry, and progressive delivery."
+    },
+    {
+      "id": "gs-devops-002",
+      "title": "Build Infrastructure with Terraform on Google Cloud",
+      "topics": ["devops_and_sre", "infrastructure"],
+      "content_type": "skill_badge",
+      "level": "intermediate",
+      "estimated_hours": 4.5,
+      "prerequisites": ["gs-found-001"],
+      "skills": ["Terraform", "IaC", "State Management", "Modules"],
+      "url": "https://www.skills.google/course_templates/636",
+      "summary": "Automate reproducible Google Cloud infrastructure with Terraform modules and remote state."
+    },
+    {
+      "id": "gs-devops-003",
+      "title": "Site Reliability Engineering: Measuring and Managing Reliability",
+      "topics": ["devops_and_sre"],
+      "content_type": "course",
+      "level": "advanced",
+      "estimated_hours": 6.0,
+      "prerequisites": ["gs-devops-001"],
+      "skills": ["SLIs", "SLOs", "Error Budgets", "Cloud Trace", "Cloud Monitoring"],
+      "url": "https://www.skills.google/paths/20",
+      "summary": "Define SLIs, SLOs, error budgets, distributed tracing, and incident response playbooks."
+    },
+    {
+      "id": "gs-db-001",
+      "title": "Enterprise Database Migration & Managed Databases on Google Cloud",
+      "topics": ["databases", "infrastructure"],
+      "content_type": "course",
+      "level": "intermediate",
+      "estimated_hours": 7.0,
+      "prerequisites": ["gs-found-001"],
+      "skills": ["Cloud SQL", "AlloyDB", "Cloud Spanner", "Database Migration Service"],
+      "url": "https://www.skills.google/paths/22",
+      "summary": "Select, operate, and migrate relational and globally distributed databases on Google Cloud."
+    },
+    {
+      "id": "gs-ws-001",
+      "title": "Gemini for Google Workspace Productivity Path",
+      "topics": ["workspace_and_productivity", "ai_and_ml"],
+      "content_type": "course",
+      "level": "beginner",
+      "estimated_hours": 3.5,
+      "prerequisites": [],
+      "skills": ["Gemini in Docs", "Gemini in Sheets", "Prompting for Productivity"],
+      "url": "https://www.skills.google/paths/234",
+      "summary": "Apply Gemini across Docs, Sheets, Slides, and Gmail to streamline daily workflows."
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "certifications": {
+    "CDL": {
+      "code": "CDL",
+      "name": "Cloud Digital Leader",
+      "level": "foundational",
+      "recommended_hours": 20,
+      "exam_guide_url": "https://cloud.google.com/learn/certification/cloud-digital-leader",
+      "domains": [
+        {"name": "Digital Transformation with Google Cloud", "weight_pct": 17},
+        {"name": "Exploring Data Transformation with Google Cloud", "weight_pct": 16},
+        {"name": "Innovating with Google Cloud Artificial Intelligence", "weight_pct": 17},
+        {"name": "Modernize Infrastructure and Applications with Google Cloud", "weight_pct": 20},
+        {"name": "Trust and Security with Google Cloud", "weight_pct": 15},
+        {"name": "Scaling with Google Cloud Operations", "weight_pct": 15}
+      ],
+      "recommended_item_ids": ["gs-found-002", "gs-found-001", "gs-ai-001", "gs-sec-001"]
+    },
+    "GENAI_LEADER": {
+      "code": "GENAI_LEADER",
+      "name": "Generative AI Leader",
+      "level": "foundational",
+      "recommended_hours": 18,
+      "exam_guide_url": "https://cloud.google.com/learn/certification/generative-ai-leader",
+      "domains": [
+        {"name": "Fundamentals of Generative AI", "weight_pct": 30},
+        {"name": "Google Cloud's Generative AI Offerings", "weight_pct": 35},
+        {"name": "Techniques to Improve Generative AI Model Output", "weight_pct": 20},
+        {"name": "Business Strategies for Successful GenAI Adoption", "weight_pct": 15}
+      ],
+      "recommended_item_ids": ["gs-ai-001", "gs-ai-002", "gs-ws-001", "gs-sec-003"]
+    },
+    "ACE": {
+      "code": "ACE",
+      "name": "Associate Cloud Engineer",
+      "level": "associate",
+      "recommended_hours": 40,
+      "exam_guide_url": "https://cloud.google.com/learn/certification/cloud-engineer",
+      "domains": [
+        {"name": "Setting up a Cloud Solution Environment", "weight_pct": 20},
+        {"name": "Planning and Configuring a Cloud Solution", "weight_pct": 20},
+        {"name": "Deploying and Implementing a Cloud Solution", "weight_pct": 25},
+        {"name": "Ensuring Successful Operation of a Cloud Solution", "weight_pct": 20},
+        {"name": "Configuring Access and Security", "weight_pct": 15}
+      ],
+      "recommended_item_ids": ["gs-found-001", "gs-inf-001", "gs-inf-003", "gs-sec-001", "gs-devops-002"]
+    },
+    "PCA": {
+      "code": "PCA",
+      "name": "Professional Cloud Architect",
+      "level": "professional",
+      "recommended_hours": 60,
+      "exam_guide_url": "https://cloud.google.com/learn/certification/cloud-architect",
+      "domains": [
+        {"name": "Designing and Planning a Cloud Solution Architecture", "weight_pct": 24},
+        {"name": "Managing and Provisioning a Solution Infrastructure", "weight_pct": 15},
+        {"name": "Designing for Security and Compliance", "weight_pct": 18},
+        {"name": "Analyzing and Optimizing Technical and Business Processes", "weight_pct": 18},
+        {"name": "Managing Implementation", "weight_pct": 11},
+        {"name": "Ensuring Solution and Operations Reliability", "weight_pct": 14}
+      ],
+      "recommended_item_ids": [
+        "gs-found-001",
+        "gs-inf-001",
+        "gs-inf-002",
+        "gs-net-001",
+        "gs-sec-002",
+        "gs-inf-004",
+        "gs-devops-002"
+      ]
+    },
+    "PDE": {
+      "code": "PDE",
+      "name": "Professional Data Engineer",
+      "level": "professional",
+      "recommended_hours": 55,
+      "exam_guide_url": "https://cloud.google.com/learn/certification/data-engineer",
+      "domains": [
+        {"name": "Designing Data Processing Systems", "weight_pct": 22},
+        {"name": "Ingesting and Processing the Data", "weight_pct": 25},
+        {"name": "Storing the Data", "weight_pct": 20},
+        {"name": "Preparing and Using Data for Analysis", "weight_pct": 15},
+        {"name": "Maintaining and Automating Data Workloads", "weight_pct": 18}
+      ],
+      "recommended_item_ids": ["gs-found-001", "gs-data-001", "gs-data-002", "gs-db-001", "gs-sec-001"]
+    },
+    "PMLE": {
+      "code": "PMLE",
+      "name": "Professional Machine Learning Engineer",
+      "level": "professional",
+      "recommended_hours": 60,
+      "exam_guide_url": "https://cloud.google.com/learn/certification/machine-learning-engineer",
+      "domains": [
+        {"name": "Architecting Low-Code AI Solutions", "weight_pct": 13},
+        {"name": "Collaborating Within and Across Teams to Manage Data and Models", "weight_pct": 16},
+        {"name": "Scaling Prototypes into ML Models", "weight_pct": 18},
+        {"name": "Serving and Scaling Models", "weight_pct": 20},
+        {"name": "Automating and Orchestrating ML Pipelines", "weight_pct": 21},
+        {"name": "Monitoring AI Solutions", "weight_pct": 12}
+      ],
+      "recommended_item_ids": ["gs-ai-001", "gs-ai-002", "gs-ai-003", "gs-ai-004", "gs-ai-005", "gs-data-002"]
+    },
+    "PCSE": {
+      "code": "PCSE",
+      "name": "Professional Cloud Security Engineer",
+      "level": "professional",
+      "recommended_hours": 55,
+      "exam_guide_url": "https://cloud.google.com/learn/certification/cloud-security-engineer",
+      "domains": [
+        {"name": "Configuring Access Within a Cloud Solution Environment", "weight_pct": 27},
+        {"name": "Managing Operations Within a Cloud Solution Environment", "weight_pct": 18},
+        {"name": "Ensuring Data Protection", "weight_pct": 20},
+        {"name": "Configuring Network Security", "weight_pct": 20},
+        {"name": "Supporting Compliance Requirements", "weight_pct": 15}
+      ],
+      "recommended_item_ids": ["gs-found-001", "gs-sec-001", "gs-sec-002", "gs-sec-003", "gs-net-001", "gs-net-002"]
+    },
+    "PCDE": {
+      "code": "PCDE",
+      "name": "Professional Cloud DevOps Engineer",
+      "level": "professional",
+      "recommended_hours": 50,
+      "exam_guide_url": "https://cloud.google.com/learn/certification/cloud-devops-engineer",
+      "domains": [
+        {"name": "Bootstrapping a Google Cloud Organization for DevOps", "weight_pct": 17},
+        {"name": "Building and Implementing CI/CD Pipelines for a Service", "weight_pct": 23},
+        {"name": "Applying Site Reliability Engineering Practices to a Service", "weight_pct": 23},
+        {"name": "Implementing Service Monitoring Strategies", "weight_pct": 21},
+        {"name": "Optimizing the Service Performance", "weight_pct": 16}
+      ],
+      "recommended_item_ids": ["gs-found-001", "gs-inf-002", "gs-devops-001", "gs-devops-002", "gs-devops-003"]
+    },
+    "PCNE": {
+      "code": "PCNE",
+      "name": "Professional Cloud Network Engineer",
+      "level": "professional",
+      "recommended_hours": 50,
+      "exam_guide_url": "https://cloud.google.com/learn/certification/cloud-network-engineer",
+      "domains": [
+        {"name": "Designing, Planning, and Prototyping a Google Cloud Network", "weight_pct": 26},
+        {"name": "Implementing Virtual Private Cloud (VPC) Instances", "weight_pct": 21},
+        {"name": "Configuring Network Services", "weight_pct": 23},
+        {"name": "Implementing Hybrid Interconnectivity", "weight_pct": 14},
+        {"name": "Managing, Monitoring, and Optimizing Network Operations", "weight_pct": 16}
+      ],
+      "recommended_item_ids": ["gs-found-001", "gs-net-001", "gs-net-002", "gs-sec-002"]
+    },
+    "PCDBE": {
+      "code": "PCDBE",
+      "name": "Professional Cloud Database Engineer",
+      "level": "professional",
+      "recommended_hours": 50,
+      "exam_guide_url": "https://cloud.google.com/learn/certification/cloud-database-engineer",
+      "domains": [
+        {"name": "Design Scalable and Highly Available Cloud Database Solutions", "weight_pct": 33},
+        {"name": "Manage a Solution That Can Span Multiple Database Solutions", "weight_pct": 36},
+        {"name": "Migrate Data Solutions", "weight_pct": 18},
+        {"name": "Deploy Scalable and Highly Available Databases in Google Cloud", "weight_pct": 13}
+      ],
+      "recommended_item_ids": ["gs-found-001", "gs-db-001", "gs-data-002", "gs-sec-001", "gs-inf-004"]
+    }
+  }
+}

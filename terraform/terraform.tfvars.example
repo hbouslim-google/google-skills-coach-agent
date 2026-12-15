@@ -1,0 +1,4 @@
+project_id      = "your-gcp-project-id"
+region          = "us-central1"
+service_name    = "google-skills-coach-agent"
+container_image = "us-central1-docker.pkg.dev/your-gcp-project-id/agent-containers/google-skills-coach-agent:latest"
